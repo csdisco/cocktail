@@ -28,7 +28,7 @@ pipeline {
 
     stage("Install dependencies") {
       steps {
-        sh "yarn install --frozen-lockfile"
+        sh "yarn install --immutable"
       }
     }
 
