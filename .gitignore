@@ -3,3 +3,12 @@ bower_components
 _SpecRunner.html
 node_modules
 .grunt
+
+# yarn 4
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/sdks
+!.yarn/versions
+.pnp.*
